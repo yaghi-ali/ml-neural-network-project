@@ -23,4 +23,4 @@ The standalone benchmark above is a new, clearly labelled reproducible addition,
 
 See [VALIDATION.md](VALIDATION.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Related projects: [scientific portfolio](https://github.com/yaghi-ali/scientific-projects). Contact: contact@optiia-consulting.fr.
+Related projects: [scientific portfolio](https://github.com/yaghi-ali/scientific-projects).
